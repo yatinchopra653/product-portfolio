@@ -1,42 +1,75 @@
-# Yatin Chopra - Product Portfolio
+# Yatin Chopra - AI and Product Portfolio
 
 Founders' Office Intern at Square Yards (Jul - Dec 2026, BITS Practice School-II). B.E. Mechanical Engineering with a Minor in Finance, BITS Pilani, K K Birla Goa Campus (2027).
 
+I turn manual business operations into live, LLM-powered products. This page covers **8** projects from one internship, spanning process mapping, product specs, AI integration, launch and user training.
+
 LinkedIn: https://www.linkedin.com/in/chopra-yatin/
 
-Note: the source code of these projects belongs to Square Yards and stays private. This page describes the product work only; it contains no company code, credentials or data.
+The source code belongs to Square Yards and stays private. This page has no company code, credentials or customer data.
 
-## 1. Prime Connect - broker partner platform (Product Owner, live)
+## 1. MyOperator Front-End Panel with Auto-Train (live)
 
-**Problem:** broker relationships and data were lost whenever a Key Account Manager left.
+- Unified **42** separate third-party panels into **1** phone-first platform for calls, WhatsApp and contacts, built over the vendor's APIs and webhooks.
+- Engineered a **CRM integration** with the calling platform across **33** accounts: calls and WhatsApp run from the panel, contacts sync back, and every call and chat event is logged against the customer in one place.
+- Built Auto-Train, an AI voice trainer that guides every user through the live panel, tab by tab, in **3** languages: English, Hindi and Hinglish.
+- Integrated an LLM that answers spoken or typed doubts in the middle of a session, so new users can onboard without a human trainer.
+- Gave team leads visibility of training progress and the questions users ask most.
+- Reduced every WhatsApp template change from **33** separate account updates to **1**, on an architecture designed to extend to a **3,500+** sales team.
+- Directed AI coding agents through a phased build plan, reviewing each release against the product spec.
 
-**What I did:** launched a shared broker partner platform; authored the BRD and PRD; adopted by 150-200 Team Leaders, Admins and KAMs.
+## 2. Azuro AI Assistant (live)
 
-Built a verified master of 1,428 brokers (offices, phone numbers, developer tie-ups, micro-markets) using Claude-based scrapers across RERA, Housing.com, 99acres, MagicBricks and JustDial.
+- Deployed an LLM-powered assistant as the **first layer** on owner and tenant WhatsApp chats, resolving basic queries before they reach a property manager.
+- Integrated it with the company's property management dashboard and database through an **MCP (Model Context Protocol) layer**, grounding its answers in live business data.
+- Designed it for natural conversation rather than fixed menus, with handover to the property manager inside the same chat.
+- Translated **210** business questions into a knowledge and data specification: what the assistant must know, where it lives and how to retrieve it.
+- Generated **1,000** synthetic conversations with LLMs to overcome the lack of real chat data, and validated behaviour with a **55**-check test set.
+- Engineered guardrails that keep emergencies, OTPs and bank details on fixed rules, outside the model's control.
+- Authored the BRD and PRD that took the assistant from business need to build.
 
-Drove 300+ partner assignments, 250+ logged calls, 80 meetings and ~15 onboardings; shipped user-requested features (locality split, call-outcome form, role-based views).
+## 3. SQY Mail Scheduler (live)
 
-Migrated to Beats CRM, moving 200+ live broker assignments with zero field disruption.
+- Compressed a **2-hour** manual mailing job into **10 minutes**, about **92%** less time, by converting **1** Excel upload into ready team emails.
+- Embedded an LLM that reads a new sheet's column names and recommends filters, layout and wording, without ever seeing the row data.
+- Automated CC and BCC from each sender's own hierarchy file, with templates, scheduling and a complete send log.
+- Made it usable by anyone in the company: each person signs in and sends from their own Gmail, with nothing to install.
 
-## 2. Azuro Renewal Panel - property renewal tracking (built and deployed)
+## 4. Prime Connect (live)
 
-**Problem:** weekly renewal updates across property managers (PMs) and admins were scattered across dashboards.
+- Built an AI-assisted data pipeline that collects broker data from RERA, Housing.com, 99acres, MagicBricks and JustDial.
+- Reconciled **28,542** RERA records with other sources into a verified master of **1,428** brokers.
+- Launched a shared platform on that data, turning broker relationships from personal contacts into a company asset that survives staff exits.
+- Drove adoption to **150-200** users, with **300+** partner assignments, **250+** logged calls and **80** meetings.
+- Migrated **200+** live assignments into the company CRM and trained the teams.
 
-**What I did:** built a PM panel with Gmail OTP login and auto-reminders, where property cards capture inspection, rent and renewal status.
+## 5. Azuro Renewal Panel (live)
 
-Built an admin panel with multi-select filters, PM-admin chat, an activity log, auto-generated WhatsApp and email meeting minutes and agendas, and weekly report exports.
+- Replaced verbal, property-by-property review meetings with property manager and admin panels built using LLM coding tools.
+- Brought **3,451** properties into **1** structured weekly review, with previous answers carried forward automatically.
+- Automated reminders, meeting notes by email and WhatsApp, and weekly reporting.
 
-Deployed with tech teams and trained PMs.
+## 6. Azuro PM OS (live)
 
-## 3. MyOperator Front-End Panel - calling and WhatsApp for Azuro (Product Owner, in development)
+- Consolidated **5** dashboards into **1** decision-first home page for **~52** property managers and **3,297** properties in **5** cities.
+- Ran an LLM-assisted study of **400** past properties, **21,505** service tickets and **25,797** inspection logs to isolate the strongest signals of owner churn.
+- Converted those signals into a daily action plan that shows each manager which property to work on first.
+- Iterated through **55** AI-prototyped design versions, wrote the **60-page** PRD, defined **13** KPIs and presented the product to the CBO.
 
-**Problem:** Azuro's PMs, team leads and super admins needed one phone-first app for calls and WhatsApp instead of MyOperator's own interface.
+## 7. MyOperator Rollout (live)
 
-**What I did:** used MyOperator only as the calling and WhatsApp backend, serving 42 Azuro accounts; expected to be used by around 3,000 people.
+- Led vendor selection, pilot and launch of a calling and WhatsApp platform, onboarding and training **42** users in **5** cities.
+- Built a Template Hub on the vendor's APIs and webhooks that sends **1** template to all **33** property manager accounts in a single click.
 
-Designed role-based views across calls, WhatsApp templates and chats, and contacts, with Gmail OTP login; the first live WhatsApp template send from the panel worked in testing.
+## 8. Customer Research and Growth
 
-Designed a voice-guided Auto-Train in English, Hindi and Hinglish with an AI doubt solver and training-progress tracking for team leads.
+- Built a dedicated calling desk with AI tools and spoke to **~200** owners and tenants to uncover why customers leave.
+- Distilled the conversations into **4** comparison reports that shaped the renewal and assistant products.
+- Designed **20+** WhatsApp campaigns that reached **500+** home buyers and generated **~200** leads, a **~40%** interest rate.
+
+## Skills
+
+LLM integration, MCP, conversational AI, voice AI, AI coding agents, prompt design, process mapping, BRD and PRD writing, KPI design, CRM integration, Python, web scraping, APIs and webhooks, workflow automation
 
 ## Contact
 
