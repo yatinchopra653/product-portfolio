@@ -18,13 +18,15 @@ The source code belongs to Square Yards and stays private. This page has no comp
 - Reduced every WhatsApp template change from **33** separate account updates to **1**, on an architecture designed to extend to a **3,500+** sales team.
 - Directed AI coding agents through a phased build plan, reviewing each release against the product spec.
 
-## 2. Azuro AI Assistant (live)
+## 2. Azuro AI Assistant (in beta testing)
 
-- Deployed an LLM-powered assistant as the **first layer** on owner and tenant WhatsApp chats, resolving basic queries before they reach a property manager.
-- Integrated it with the company's property management dashboard and database through an **MCP (Model Context Protocol) layer**, grounding its answers in live business data.
+- Built an LLM-powered assistant designed as the **first layer** on owner and tenant WhatsApp chats, resolving basic queries before they reach a property manager.
+- Designed the **MCP (Model Context Protocol) layer** that connects it to the company's property management dashboard and database, grounding its answers in live business data.
 - Designed it for natural conversation rather than fixed menus, with handover to the property manager inside the same chat.
 - Translated **210** business questions into a knowledge and data specification: what the assistant must know, where it lives and how to retrieve it.
 - Generated **1,000** synthetic conversations with LLMs to overcome the lack of real chat data, and validated behaviour with a **55**-check test set.
+- Took it through **2** QA rounds, raising the pass rate on the same cases from **64%** to **88%**.
+- Passed **10 of 10** security tests on retest, including prompt injection, SQL injection and false admin claims, and strengthened API and MCP security using **Akamai API Security** guidelines.
 - Engineered guardrails that keep emergencies, OTPs and bank details on fixed rules, outside the model's control.
 - Authored the BRD and PRD that took the assistant from business need to build.
 
@@ -69,7 +71,7 @@ The source code belongs to Square Yards and stays private. This page has no comp
 
 ## Skills
 
-LLM integration, MCP, conversational AI, voice AI, AI coding agents, prompt design, process mapping, BRD and PRD writing, KPI design, CRM integration, Python, web scraping, APIs and webhooks, workflow automation
+LLM integration, MCP, AI and API security, conversational AI, voice AI, AI coding agents, prompt design, process mapping, BRD and PRD writing, KPI design, CRM integration, Python, web scraping, APIs and webhooks, workflow automation
 
 ## Contact
 
