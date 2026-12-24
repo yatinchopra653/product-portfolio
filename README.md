@@ -18,7 +18,7 @@ The source code belongs to Square Yards and stays private. This page has no comp
 - Reduced every WhatsApp template change from **33** separate account updates to **1**, on an architecture designed to extend to a **3,500+** sales team.
 - Directed AI coding agents through a phased build plan, reviewing each release against the product spec.
 
-## 2. Azuro AI Assistant (in beta testing)
+## 2. Azuro AI Assistant (live)
 
 - Built an LLM-powered assistant designed as the **first layer** on owner and tenant WhatsApp chats, resolving basic queries before they reach a property manager.
 - Designed the **MCP (Model Context Protocol) layer** that connects it to the company's property management dashboard and database, grounding its answers in live business data.
@@ -42,7 +42,7 @@ The source code belongs to Square Yards and stays private. This page has no comp
 - Built an AI-assisted data pipeline that collects broker data from RERA, Housing.com, 99acres, MagicBricks and JustDial.
 - Reconciled **28,542** RERA records with other sources into a verified master of **1,428** brokers.
 - Launched a shared platform on that data, turning broker relationships from personal contacts into a company asset that survives staff exits.
-- Drove adoption to **150-200** users, with **300+** partner assignments, **250+** logged calls and **80** meetings.
+- Drove adoption to **82** users, with **300+** partner assignments, **250+** logged calls and **80** meetings.
 - Migrated **200+** live assignments into the company CRM and trained the teams.
 
 ## 5. Azuro Renewal Panel (live)
